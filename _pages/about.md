@@ -17,7 +17,7 @@ redirect_from:
 
 <span class='anchor' id='about-me'></span>
 
-Hi! I'm **Feiyu Jia (贾飞宇)**, an incoming Ph.D. student (Fall 2026) at [MMLab@HKU](https://mmlab.hk/), [The University of Hong Kong](https://www.hku.hk/), advised by [Prof. Ping Luo](https://luoping.me/). I received my bachelor's degree from [Northwestern Polytechnical University](https://www.nwpu.edu.cn/). Previously, I worked at [Shanghai AI Lab](https://www.shlab.org.cn/) with [Dr. Jiangmiao Pang](https://oceanpang.github.io/), and [Dr. Jingbo Wang](https://wangjingbo1219.github.io/). My research interest includes **Teleoperation, Humanoid robots and Embodied Ai**. My CV is available [here](/images/FeiyuJia_CV.pdf). Feel free to drop me an [email](mailto:feiyujia635@gmail.com) or reach me on WeChat: jy54796666.
+Hi! I'm **Feiyu Jia (贾飞宇)**, a first year Ph.D. student at [MMLab@HKU](https://mmlab.hk/), [The University of Hong Kong](https://www.hku.hk/), advised by [Prof. Ping Luo](https://luoping.me/). Previously, I worked at [Shanghai AI Lab](https://www.shlab.org.cn/) with [Dr. Jiangmiao Pang](https://oceanpang.github.io/), and [Dr. Jingbo Wang](https://wangjingbo1219.github.io/). I received my bachelor's degree from [Northwestern Polytechnical University](https://www.nwpu.edu.cn/). My research interest includes **Tactile in Embodied AI, Teleoperation, Humanoid robots**. My CV is available [here](/images/FeiyuJia_CV.pdf). Feel free to drop me an [email](mailto:feiyujia635@gmail.com) or reach me on WeChat: jy54796666.
 
 
 # 🔥 News
